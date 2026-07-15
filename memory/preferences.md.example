@@ -1,0 +1,8 @@
+# Preferences
+
+- Automatically clean Trash items older than 14 days.
+- Do not automatically clean any other category.
+- Notifications are enabled.
+- Exclusions: none.
+
+Changes that broaden automatic cleanup require explicit approval.

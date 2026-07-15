@@ -1,0 +1,9 @@
+# Pending review
+
+The live `pending-review.tsv` stores one raw scanner record per candidate. Each
+candidate has a stable ID such as `C0123456789`; decisions should refer to that
+ID, not a pathname copied from a report.
+
+Candidate reviews expire when a newer weekly scan replaces the TSV or when the
+candidate's recorded identity, size, or modification time no longer matches.
+Run a fresh review after expiry.

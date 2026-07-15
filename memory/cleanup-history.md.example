@@ -1,0 +1,13 @@
+# Cleanup history
+
+This file is an append-only journal. Weekly runs add records in this form:
+
+```text
+- YYYY-MM-DD HH:MM:SS +ZZZZ | weekly_run status=success report=YYYYMMDD-HHMMSS-weekly-report.md reclaimed_bytes=0
+```
+
+Cleanup operations may append additional intent, outcome, recovery, skip, or
+partial-failure records. Do not rewrite prior entries.
+
+A policy change is not inferred from a one-time decision. Persistent changes
+require explicit language such as “always allow.”
